@@ -1,5 +1,6 @@
 # Einfluss-der-Perforationsgeometrie-auf-die-Aerodynamik-von-Padel-Schl-gern
 GitHub-Repository für meine Bachelorarbeit: Einfluss der Perforationsgeometrie auf die Aerodynamik von Padel-Schlägern: Numerische Untersuchung mittels CFD.
+
 Dieses Repository enthält die im Rahmen der Arbeit verwendeten Geometrien, Simulationsergebnisse sowie Matlab-Skripte zur statistischen Auswertung der CFD-Daten.
 
 ## Enthaltene Dateien
